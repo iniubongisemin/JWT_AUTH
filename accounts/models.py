@@ -9,7 +9,7 @@ from .managers import UserManager
 class User(AbstractBaseUser, PermissionsMixin):
     email = models.EmailField(_("email address"), unique=True)
     first_name = models.CharField(_("first_name"), max_length=150, blank=True)
-    last_name = models.CharField(_("last_name", max_length=150, blank=True))
+    last_name = models.CharField(_("last_name"), max_length=150, blank=True)
 
     is_staff = models.BooleanField(
         _("staff status"),
